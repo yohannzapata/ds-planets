@@ -1,14 +1,33 @@
 # Planets
 
-Part of my [data-sci](https://github.com/yohannzapata/data-sci) collection.
+A short Python script that finds the biggest planet in the solar system and compares its width
+with Earth's.
 
-## Question
+This project is part of my [Data Science Projects](https://github.com/yohannzapata/data-sci)
+collection.
 
-Which planet is the biggest, and how many Earths wide is it?
+## Dataset
 
-## Answer
+`planets.csv` has one row for each of the eight planets. The values come from the
+[NASA Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/), read on
+31 December 2026.
 
-Jupiter. It is about 11 Earths wide.
+| Column | Description |
+|--------|-------------|
+| `planet` | Name of the planet |
+| `diameter_km` | Diameter in kilometres |
+
+## Getting Started
+
+You need [Python 3.12](https://www.python.org/downloads/) or later. No extra packages are needed.
+
+```bash
+git clone https://github.com/yohannzapata/ds-planets.git
+cd ds-planets
+python main.py
+```
+
+## Results
 
 ```
 Biggest planet: Jupiter
@@ -16,16 +35,17 @@ Diameter: 142984 km
 That is 11.2 Earths wide
 ```
 
-## Data
+Jupiter is the biggest planet. It is about 11 times as wide as Earth.
 
-`planets.csv` lists the diameter of each planet in kilometres. The numbers come from the
-[NASA Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/), read on
-31 December 2026.
-
-## Run it
-
-You only need Python.
+## Project Structure
 
 ```
-python main.py
+ds-planets/
+├── main.py        Script that finds the biggest planet
+├── planets.csv    Planet diameters
+└── README.md
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
