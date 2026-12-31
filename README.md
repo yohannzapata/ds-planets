@@ -12,6 +12,9 @@ collection.
 [NASA Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/), read on
 31 December 2026.
 
+NASA content is [generally not subject to copyright](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+in the United States. NASA asks to be acknowledged as the source.
+
 | Column | Description |
 |--------|-------------|
 | `planet` | Name of the planet |
