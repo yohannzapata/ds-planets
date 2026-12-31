@@ -16,3 +16,10 @@ for planet in planets:
 
 print("Biggest planet:", biggest)
 print("Diameter:", biggest_diameter, "km")
+
+# Compare it with Earth.
+for planet in planets:
+    if planet["planet"] == "Earth":
+        earth_diameter = int(planet["diameter_km"])
+
+print("That is", round(biggest_diameter / earth_diameter, 1), "Earths wide")
